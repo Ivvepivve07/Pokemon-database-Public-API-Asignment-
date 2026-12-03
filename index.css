@@ -5,5 +5,13 @@ header {
   justify-content: center;
 }
 
-.headerTitle {
+.showButtons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.headerTitle,
+.pokeName {
+  font-family: "Lato";
 }
