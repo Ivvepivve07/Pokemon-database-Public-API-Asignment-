@@ -1,5 +1,13 @@
-/* Header */
+* {
+  box-sizing: border-box;
+}
 
+body{
+  margin: 0 auto;
+}
+
+
+/* Header */
 header {
   display: flex;
   justify-content: center;
@@ -14,4 +22,18 @@ header {
 .headerTitle,
 .pokeName {
   font-family: "Lato";
+}
+
+/* cards */
+.cardBox{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card{
+  width: fit-content;
+}
+
+.sprite{
+  scale: 50%;
 }
