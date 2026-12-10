@@ -40,6 +40,7 @@ header {
 .cardBox{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  justify-self:center;
 }
 
 .card{
@@ -47,6 +48,9 @@ header {
   width: fit-content;
   background-color: var(--secondary-color);
   margin: 8px;
+  border-radius: 16px;
+  border: 1px solid;
+  color: var(--text-color);
 }
 
 .pokemonName{
@@ -77,9 +81,10 @@ ul{
 
 .type {
   font-family: var(--main-font);
-  color: #fff;
+  color: var(--text-color);
   text-transform: capitalize;
   padding: 8px;
   border-radius: 16px;
+  border: 1px solid;
 }
 
