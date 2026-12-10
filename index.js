@@ -40,7 +40,6 @@ async function loadPokemon() {
 
   const data = await response.json();
 
-  // Hämta detaljer för alla 20 pokémon parallellt
   const detailedPokemon = await Promise.all(
     data.results.map(async (pokemon) => {
       const res = await fetch(pokemon.url);
@@ -64,7 +63,6 @@ async function loadPokemon() {
     image.alt = pokemon.name;
     image.classList.add("sprite");
 
-    // Typer
     const types = document.createElement("ul");
     types.classList.add("types");
 
