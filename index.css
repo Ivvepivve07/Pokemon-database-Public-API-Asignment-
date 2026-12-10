@@ -58,3 +58,8 @@ font-family: var(--main-font);
 .sprite{
   scale: 50%;
 }
+
+ul
+{
+    list-style-type: none;
+}

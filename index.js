@@ -40,7 +40,11 @@ async function loadPokemon() {
 
   const data = await response.json();
 
+<<<<<<< HEAD
   const detailedPokemon = await Promise.all(
+=======
+  const pokemonDetails = await Promise.all(
+>>>>>>> 30bca72 (testing)
     data.results.map(async (pokemon) => {
       const res = await fetch(pokemon.url);
       if (!res.ok) {
@@ -50,7 +54,7 @@ async function loadPokemon() {
     }),
   );
 
-  detailedPokemon.forEach((pokemon) => {
+  pokemonDetails.forEach((pokemon) => {
     const card = document.createElement("article");
     card.classList.add("card");
 
