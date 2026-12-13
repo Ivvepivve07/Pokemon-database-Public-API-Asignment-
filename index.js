@@ -61,7 +61,10 @@ async function loadPokemon() {
     ? `linear-gradient(45deg, ${cardColors[0]}, ${cardColors[1]})`
     : cardColors[0];
 
-    
+    const pokemonId = document.createElement("h1");
+    pokemonId.textContent = `#${pokemon.id}`;
+    pokemonId.classList.add("pokemonId");
+
 
     const name = document.createElement("h2");
     name.textContent = pokemon.name;
@@ -83,7 +86,7 @@ async function loadPokemon() {
       types.append(li);
     });
 
-    card.append(name, image, types);
+    card.append(pokemonId, name, image, types);
     cardBox.append(card);
   });
 
