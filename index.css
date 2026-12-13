@@ -5,7 +5,14 @@
   --text-color: #EBEBD3;
 
   /* fonts */
-  --main-font: "Lato"
+  --main-font: "Lato";
+  --font-weight-900: 900;
+  --font-weight-100: 100;
+
+  /* gaps */
+  --s-gap: 8px;
+  --m-gap: 16px;
+  --l-gap: 32px;
 }
 
 * {
@@ -40,18 +47,30 @@ header {
 .cardBox{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  justify-self:center;
 }
 
 .card{
   text-align: center;
   width: fit-content;
   background-color: var(--secondary-color);
-  margin: 8px;
+  margin: var(--s-gap);
+  border-radius: 16px;
+  border: 1px solid;
+  color: var(--text-color);
+}
+
+/* card content */
+
+.pokemonId{
+  font-weight: var(--font-weight-100);
 }
 
 .pokemonName{
 color: var(--text-color);
 font-family: var(--main-font);
+font-weight: var(--font-weight-900);
+text-transform: capitalize;
 
 }
 
@@ -59,7 +78,28 @@ font-family: var(--main-font);
   scale: 50%;
 }
 
-ul
-{
-    list-style-type: none;
+/* type */
+
+ul{
+  list-style: none;
 }
+
+
+.types{
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.type {
+  font-family: var(--main-font);
+  color: var(--text-color);
+  text-transform: capitalize;
+  padding: 8px;
+  border-radius: 16px;
+  border: 1px solid;
+}
+

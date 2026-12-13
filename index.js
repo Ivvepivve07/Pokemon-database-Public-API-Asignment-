@@ -54,6 +54,18 @@ async function loadPokemon() {
     const card = document.createElement("article");
     card.classList.add("card");
 
+    const cardColors = pokemon.types.map(({type})=> mapColorToType(type.name));
+
+    card.style.background =
+    cardColors.length > 1
+    ? `linear-gradient(45deg, ${cardColors[0]}, ${cardColors[1]})`
+    : cardColors[0];
+
+    const pokemonId = document.createElement("h1");
+    pokemonId.textContent = `#${pokemon.id}`;
+    pokemonId.classList.add("pokemonId");
+
+
     const name = document.createElement("h2");
     name.textContent = pokemon.name;
     name.classList.add("pokemonName");
@@ -74,11 +86,22 @@ async function loadPokemon() {
       types.append(li);
     });
 
-    card.append(name, image, types);
+    card.append(pokemonId, name, image, types);
     cardBox.append(card);
   });
 
   offset += 20;
+
+moreButton.addEventListener("click", loadPokemon);
+
+lessButton.addEventListener("click", () => {
+  if (offset <= 20) return;
+
+  for (let i = 0; i < 20; i++) {
+    cardBox.lastElementChild.remove();
+  }
+  offset -= 20;
+});
 }
 
 loadPokemon();
