@@ -40,7 +40,7 @@ async function loadPokemon() {
 
   const data = await response.json();
 
-  const detailedPokemon = await Promise.all(
+  const pokemonDetails = await Promise.all(
     data.results.map(async (pokemon) => {
       const res = await fetch(pokemon.url);
       if (!res.ok) {
@@ -50,7 +50,7 @@ async function loadPokemon() {
     }),
   );
 
-  detailedPokemon.forEach((pokemon) => {
+  pokemonDetails.forEach((pokemon) => {
     const card = document.createElement("article");
     card.classList.add("card");
 
@@ -64,11 +64,13 @@ async function loadPokemon() {
     const pokemonId = document.createElement("h1");
     pokemonId.textContent = `#${pokemon.id}`;
     pokemonId.classList.add("pokemonId");
+    pokemonId.classList.add("cardText");
 
 
     const name = document.createElement("h2");
     name.textContent = pokemon.name;
     name.classList.add("pokemonName");
+    name.classList.add("cardText");
 
     const image = document.createElement("img");
     image.src = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${pokemon.id}.png`;
