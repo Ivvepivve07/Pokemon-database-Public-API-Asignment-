@@ -5,7 +5,14 @@
   --text-color: #EBEBD3;
 
   /* fonts */
-  --main-font: "Lato"
+  --main-font: "Lato";
+  --font-weight-900: 900;
+  --font-weight-100: 100;
+
+  /* gaps */
+  --s-gap: 8px;
+  --m-gap: 16px;
+  --l-gap: 32px;
 }
 
 * {
@@ -47,15 +54,22 @@ header {
   text-align: center;
   width: fit-content;
   background-color: var(--secondary-color);
-  margin: 8px;
+  margin: var(--s-gap);
   border-radius: 16px;
   border: 1px solid;
   color: var(--text-color);
 }
 
+/* card content */
+
+.pokemonId{
+  font-weight: var(--font-weight-100);
+}
+
 .pokemonName{
 color: var(--text-color);
 font-family: var(--main-font);
+font-weight: var(--font-weight-900);
 text-transform: capitalize;
 
 }
@@ -63,6 +77,7 @@ text-transform: capitalize;
 .sprite{
   scale: 50%;
 }
+
 /* type */
 
 ul{
