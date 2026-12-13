@@ -58,8 +58,10 @@ async function loadPokemon() {
 
     card.style.background =
     cardColors.length > 1
-    ? `linear-gradient(135deg, ${cardColors[0]}, ${cardColors[1]})`
+    ? `linear-gradient(45deg, ${cardColors[0]}, ${cardColors[1]})`
     : cardColors[0];
+
+    
 
     const name = document.createElement("h2");
     name.textContent = pokemon.name;
