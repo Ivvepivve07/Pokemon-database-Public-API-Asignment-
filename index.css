@@ -47,7 +47,9 @@ header {
 .cardBox{
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  justify-self: center;
+  width: calc(100% - 32px);
+  margin: 0 auto;
+  gap: var(--m-gap);
 }
 
 @media (max-width: 1199px) {
@@ -63,16 +65,27 @@ header {
 }
 
 .card{
-  text-align: center;
-  width: fit-content;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
   background-color: var(--secondary-color);
-  margin: var(--s-gap);
+  margin: 0;
   border-radius: 16px;
   border: 1px solid;
   color: var(--text-color);
 }
 
+
 /* card content */
+
+.cardText{
+  width: fit-content;
+  text-align: center;
+}
+
+
 
 .pokemonId{
   font-weight: var(--font-weight-100);
