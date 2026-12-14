@@ -24,7 +24,18 @@ body{
 background-color: var(--main-color);
 }
 
+.cardBox{
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    width: fit-content;
+    margin: 12px;
+}
+
 .shuffle{
 display: flex;
 justify-content: center;
+margin: 16px;
 }
