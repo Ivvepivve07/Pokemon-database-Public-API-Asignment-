@@ -31,18 +31,18 @@ async function loadPokemon() {
     cardBox.append(createCard(pokemon));
   });
 
-  offset += 20;
+  offset += 21;
 }
 
 moreButton.addEventListener("click", loadPokemon);
 
 lessButton.addEventListener("click", () => {
-  if (offset <= 20) return;
+  if (offset <= 21) return;
 
-  for (let i = 0; i < 20; i++) {
+  for (let i = 0; i < 21; i++) {
     cardBox.lastElementChild.remove();
   }
-  offset -= 20;
+  offset -= 21;
 });
 
 loadPokemon();
