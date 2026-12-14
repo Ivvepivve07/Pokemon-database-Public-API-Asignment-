@@ -28,14 +28,25 @@ background-color: var(--main-color);
 /* Header */
 header {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
 }
 
-.showButtons {
-  display: flex;
-  justify-content: center;
-  gap: 16px;
+.navBar{
+  margin: var(--l-gap);
 }
+
+.link{
+  color: var(--text-color);
+  text-decoration: none;
+  border-color: white;
+  background-color: rgba(0, 0, 0, 0.423);
+  padding: 4px;
+  border: 2px solid;
+  border-radius: 8px;
+}
+
+
 
 .headerTitle,
 .pokeName {
@@ -49,11 +60,9 @@ header {
   grid-template-columns: repeat(1, minmax(0, 1fr));
   width: calc(100% - 32px);
   margin: 0 auto;
+  transition: 0.5s ease-in-out;
   gap: var(--m-gap);
 }
-
-
-
 
 .card{
   display: flex;
@@ -67,6 +76,11 @@ header {
   border-radius: 16px;
   border: 1px solid;
   color: var(--text-color);
+  transition: transform 0.5s ease-in-out;
+}
+
+.card:hover{
+  transform: scale(1.1);
 }
 
 
@@ -77,9 +91,8 @@ header {
   text-align: center;
 }
 
-
-
 .pokemonId{
+  font-family: var(--main-font);
   font-weight: var(--font-weight-100);
 }
 
@@ -125,6 +138,9 @@ ul{
 /* buttons */
 .showButtons{
   margin: var(--l-gap);
+  display: flex;
+  justify-content: center;
+  gap: 16px;
 }
 
 .showButtons button,
@@ -134,7 +150,8 @@ ul{
   color: var(--text-color);
   border-radius: 16px;
   padding: 8px;
-box-shadow: 0 8px 11px 1px rgba(0, 0, 0, 0.416);
+  box-shadow: 0 8px 11px 1px rgba(0, 0, 0, 0.416);
+  cursor: pointer;
 }
 
 /* media */

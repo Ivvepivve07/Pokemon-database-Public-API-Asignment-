@@ -31,7 +31,7 @@ return colorMapping[type]
 
 async function loadPokemon() {
   const response = await fetch(
-    `https://pokeapi.co/api/v2/pokemon?limit=20&offset=${offset}`,
+    `https://pokeapi.co/api/v2/pokemon?limit=21&offset=${offset}`,
   );
 
   if (!response.ok) {
@@ -92,17 +92,17 @@ async function loadPokemon() {
     cardBox.append(card);
   });
 
-  offset += 20;
+  offset += 21;
 
 moreButton.addEventListener("click", loadPokemon);
 
 lessButton.addEventListener("click", () => {
-  if (offset <= 20) return;
+  if (offset <= 21) return;
 
-  for (let i = 0; i < 20; i++) {
+  for (let i = 0; i < 21; i++) {
     cardBox.lastElementChild.remove();
   }
-  offset -= 20;
+  offset -= 21;
 });
 }
 

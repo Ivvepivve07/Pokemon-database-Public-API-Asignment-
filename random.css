@@ -1,0 +1,30 @@
+:root{
+  /* colors */
+  --main-color: #083D77;
+  --secondary-color: #DA4167;
+  --text-color: #EBEBD3;
+
+  /* fonts */
+  --main-font: "Lato";
+  --font-weight-900: 900;
+  --font-weight-100: 100;
+
+  /* gaps */
+  --s-gap: 8px;
+  --m-gap: 16px;
+  --l-gap: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0 auto;
+background-color: var(--main-color);
+}
+
+.shuffle{
+display: flex;
+justify-content: center;
+}
