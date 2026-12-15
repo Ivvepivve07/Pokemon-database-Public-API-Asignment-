@@ -45,8 +45,6 @@ async function loadPokemon() {
     cardBox.append(createCard(pokemon));
   });
 
-
-
   offset += 21;
 }
 
