@@ -24,6 +24,12 @@ body{
 background-color: var(--main-color);
 }
 
+/* Cards */
+
+.pokemonId{
+font-weight: 100;
+}
+
 .cardBox{
     display: flex;
     justify-content: center;
@@ -32,7 +38,9 @@ background-color: var(--main-color);
 .card{
     width: fit-content;
     margin: 12px;
-}
+  }
+
+/* shuffle */
 
 .shuffle{
 display: flex;

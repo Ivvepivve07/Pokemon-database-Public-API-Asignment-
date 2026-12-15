@@ -34,7 +34,7 @@ export function createCard(pokemon) {
       ? `linear-gradient(45deg, ${cardColors[0]}, ${cardColors[1]})`
       : cardColors[0];
 
-  const pokemonId = document.createElement("h1");
+  const pokemonId = document.createElement("p");
   pokemonId.textContent = `#${(pokemon.id)}`;
   pokemonId.classList.add("pokemonId");
 

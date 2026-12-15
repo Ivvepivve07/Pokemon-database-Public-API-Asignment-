@@ -6,6 +6,12 @@
 
   /* fonts */
   --main-font: "Lato";
+
+  --size-l-32px:32px;
+  --size-m-16px:16px;
+  --size-s-8px:8px;
+
+
   --font-weight-900: 900;
   --font-weight-100: 100;
 
@@ -46,12 +52,25 @@ header {
   border-radius: 8px;
 }
 
-
-
 .headerTitle,
 .pokeName {
   font-family: var(--main-font);
   color: var(--text-color);
+}
+
+.filter{
+  margin: var(--l-gap);
+  border-radius: 16px;
+  color: white;
+  font-family: var(--main-font);
+  font-weight: var(--font-weight-900);
+}
+
+legend{
+  margin: 0 auto;
+  padding: 0 8px;
+  text-decoration: underline;
+  text-align: center;
 }
 
 /* cards */
@@ -80,7 +99,7 @@ header {
 }
 
 .card:hover{
-  transform: scale(1.1);
+  transform: scale(1.05);
 }
 
 
@@ -94,6 +113,8 @@ header {
 .pokemonId{
   font-family: var(--main-font);
   font-weight: var(--font-weight-100);
+  font-size: var(--size-l-32px);
+
 }
 
 .pokemonName{
