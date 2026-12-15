@@ -38,6 +38,11 @@ header {
   align-items: center;
 }
 
+.headerBox {
+  display: flex;
+  justify-content: center;
+}
+
 .navBar{
   margin: var(--l-gap);
 }
@@ -52,7 +57,28 @@ header {
   border-radius: 8px;
 }
 
-.headerTitle,
+.headerTitle {
+  display: inline-block;
+  margin: var(--m-gap) 0;
+  font-family: var(--main-font);
+  color: var(--text-color);
+}
+
+.headerTitle span {
+  display: inline-block;
+  transform-origin: center bottom;
+  animation: bounce 1.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.headerTitle span:nth-child(1) { animation-delay: 0s; }
+.headerTitle span:nth-child(2) { animation-delay: 0.08s; }
+.headerTitle span:nth-child(3) { animation-delay: 0.16s; }
+.headerTitle span:nth-child(4) { animation-delay: 0.24s; }
+.headerTitle span:nth-child(5) { animation-delay: 0.32s; }
+.headerTitle span:nth-child(6) { animation-delay: 0.40s; }
+.headerTitle span:nth-child(7) { animation-delay: 0.48s; }
+
 .pokeName {
   font-family: var(--main-font);
   color: var(--text-color);
@@ -188,3 +214,15 @@ ul{
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* keyframes */
+
+@keyframes bounce {
+  0%, 100%{
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-15px);
+  }
+}
+
