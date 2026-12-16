@@ -1,0 +1,233 @@
+:root{
+  /* colors */
+  --main-color: #083D77;
+  --secondary-color: #DA4167;
+  --text-color: #EBEBD3;
+
+  /* fonts */
+  --main-font: "Lato";
+
+  --size-l-32px:32px;
+  --size-m-16px:16px;
+  --size-s-8px:8px;
+
+
+  --font-weight-900: 900;
+  --font-weight-100: 100;
+
+  /* gaps */
+  --s-gap: 8px;
+  --m-gap: 16px;
+  --l-gap: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0 auto;
+background-color: var(--main-color);
+}
+
+
+/* Header */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.headerBox {
+  display: flex;
+  justify-content: center;
+}
+
+.navBar{
+  margin: var(--l-gap);
+}
+
+.link{
+  color: var(--text-color);
+  text-decoration: none;
+  border-color: white;
+  background-color: rgba(0, 0, 0, 0.423);
+  padding: 4px;
+  border: 2px solid;
+  border-radius: 8px;
+}
+
+.headerTitle {
+  display: inline-block;
+  margin: var(--m-gap) 0;
+  font-family: var(--main-font);
+  color: var(--text-color);
+}
+
+.headerTitle span {
+  display: inline-block;
+  transform-origin: center bottom;
+  animation: bounce 1.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.headerTitle span:nth-child(1) { animation-delay: 0s; }
+.headerTitle span:nth-child(2) { animation-delay: 0.08s; }
+.headerTitle span:nth-child(3) { animation-delay: 0.16s; }
+.headerTitle span:nth-child(4) { animation-delay: 0.24s; }
+.headerTitle span:nth-child(5) { animation-delay: 0.32s; }
+.headerTitle span:nth-child(6) { animation-delay: 0.40s; }
+.headerTitle span:nth-child(7) { animation-delay: 0.48s; }
+
+.pokeName {
+  font-family: var(--main-font);
+  color: var(--text-color);
+}
+
+.filter{
+  margin: var(--l-gap);
+  border-radius: 16px;
+  color: white;
+  font-family: var(--main-font);
+  font-weight: var(--font-weight-900);
+}
+
+legend{
+  margin: 0 auto;
+  padding: 0 8px;
+  text-decoration: underline;
+  text-align: center;
+}
+
+/* cards */
+.cardBox{
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  width: calc(100% - 32px);
+  margin: 0 auto;
+  transition: 0.5s ease-in-out;
+  gap: var(--m-gap);
+}
+
+.card{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  background-color: var(--secondary-color);
+  margin: 0;
+  border-radius: 16px;
+  border: 1px solid;
+  color: var(--text-color);
+  transition: transform 0.5s ease-in-out;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.card:hover{
+  transform: scale(1.05);
+}
+
+
+/* card content */
+
+.cardText{
+  width: fit-content;
+  text-align: center;
+}
+
+.pokemonId{
+  font-family: var(--main-font);
+  font-weight: var(--font-weight-100);
+  font-size: var(--size-l-32px);
+
+}
+
+.pokemonName{
+  color: var(--text-color);
+  font-family: var(--main-font);
+  font-weight: var(--font-weight-900);
+  text-transform: capitalize;
+  
+}
+
+.sprite{
+  width: min(100%, 240px);
+  height: auto;
+}
+
+/* type */
+
+ul{
+  list-style: none;
+}
+
+
+.types{
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.type {
+  box-shadow: 1px 4px 6px 2px rgb(0 0 0 / 32%);
+  font-family: var(--main-font);
+  color: var(--text-color);
+  text-transform: capitalize;
+  padding: 8px;
+  border-radius: 16px;
+  border: 1px solid;
+}
+
+/* buttons */
+.showButtons{
+  margin: var(--l-gap);
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.showButtons button,
+.showButton {
+  background-color: var(--secondary-color);
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+  border-radius: 16px;
+  padding: 8px;
+  box-shadow: 0 8px 11px 1px rgba(0, 0, 0, 0.416);
+  cursor: pointer;
+}
+
+/* media */
+
+@media (min-width: 1200px) {
+  .cardBox {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .cardBox {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* keyframes */
+
+@keyframes bounce {
+  0%, 100%{
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

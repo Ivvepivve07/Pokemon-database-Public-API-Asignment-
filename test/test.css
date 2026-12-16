@@ -1,0 +1,64 @@
+:root{
+  /* colors */
+  --main-color: #083D77;
+  --secondary-color: #DA4167;
+  --text-color: #EBEBD3;
+
+  /* fonts */
+  --main-font: "Lato"
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0 auto;
+background-color: var(--main-color);
+}
+
+
+/* Header */
+header {
+  display: flex;
+  justify-content: center;
+}
+
+.showButtons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.headerTitle,
+.pokeName {
+  font-family: var(--main-font);
+  color: var(--text-color);
+}
+
+/* cards */
+.cardBox{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card{
+  text-align: center;
+  width: fit-content;
+  background-color: var(--secondary-color);
+  margin: 8px;
+}
+
+.pokemonName{
+color: var(--text-color);
+font-family: var(--main-font);
+
+}
+
+.sprite{
+  scale: 50%;
+}
+
+ul{
+    list-style-type: none;
+}

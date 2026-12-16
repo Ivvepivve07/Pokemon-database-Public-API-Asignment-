@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokedex</title>
+    <script type="module" src="index.js" defer></script>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="headerBox">
+        <h1 class="headerTitle"><span>p</span><span>o</span><span>k</span><span>e</span><span>d</span><span>e</span><span>x</span></h1>
+      </div>
+      <div>
+        <nav class="navBar">
+          <a class="link randomLink" href="random.html">Random Pokemon</a>
+        </nav>
+      </div>
+      
+  <fieldset id="filter" class="filter">
+    <legend>Generations</legend>
+    <label><input type="checkbox" value="1" /> Gen 1</label>
+    <label><input type="checkbox" value="2" /> Gen 2</label>
+    <label><input type="checkbox" value="3" /> Gen 3</label>
+    <label><input type="checkbox" value="4" /> Gen 4</label>
+    <label><input type="checkbox" value="5" /> Gen 5</label>
+    <label><input type="checkbox" value="6" /> Gen 6</label>
+    <label><input type="checkbox" value="7" /> Gen 7</label>
+    <label><input type="checkbox" value="8" /> Gen 8</label>
+    <label><input type="checkbox" value="9" /> Gen 9</label>
+  </fieldset>
+    </header>
+    <main>
+      <div id="cardBox" class="cardBox" aria-live="polite"></div>
+      
+      <div class="showButtons">
+        <button class="showButton" id="less">Show Less</button>
+        <button class="showButton" id="more">Show More</button>
+      </div>
+    </main>
+  </body>
+</html>
